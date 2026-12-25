@@ -1,0 +1,26 @@
+From: "Bank Security" <security@bank-example.com>
+To: user@example.com
+Reply-To: attacker@fake-bank.com
+Return-Path: <attacker@fake-bank.com>
+Subject: Urgent Account Verification Required
+Date: Wed, 2 Sep 2026 10:30:00 +0530
+Message-ID: <123456@example.com>
+Received: from mail.fake-bank.com (203.0.113.10) by mail.example.com;
+    Wed, 2 Sep 2026 10:29:55 +0530
+Received: from unknown (198.51.100.20) by mail.fake-bank.com;
+    Wed, 2 Sep 2026 10:29:40 +0530
+Authentication-Results: mail.example.com;
+    spf=fail;
+    dkim=none;
+    dmarc=fail
+
+MIME-Version: 1.0
+Content-Type: text/plain
+
+Dear Customer,
+
+Your account requires urgent verification.
+
+Please click the link below to verify your account immediately.
+
+http://fake-bank.com/verify

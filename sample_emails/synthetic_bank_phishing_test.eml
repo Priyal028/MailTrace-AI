@@ -1,0 +1,45 @@
+From: Bank Security Team <security-alert@secure-example.com>
+To: test-recipient@example.net
+Reply-To: account-recovery@unrelated-example.net
+Subject: URGENT: Your bank account will be suspended today
+Date: Wed, 23 Dec 2026 10:30:00 +0000
+Message-ID: <synthetic-phishing-test-001@secure-example.com>
+Return-Path: <bounce@unrelated-example.net>
+Received: from mail.unrelated-example.net (mail.unrelated-example.net
+ [198.51.100.25]) by mx.example.net; Wed, 23 Dec 2026 10:30:00 +0000
+Authentication-Results: mx.example.net; spf=fail
+ smtp.mailfrom=unrelated-example.net; dkim=none; dmarc=fail
+ header.from=secure-example.com
+X-MailTrace-Test: SYNTHETIC-TRAINING-SAMPLE-NOT-A-REAL-BANK-EMAIL
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+SYNTHETIC PHISHING TEST =E2=80=94 FOR LOCAL MAILTRACE AI TESTING ONLY
+
+Dear Customer,
+
+URGENT: We detected unusual activity on your bank account.
+
+Your account will be temporarily suspended within 24 hours unless you verify
+your details immediately.
+
+To restore access, review your account at:
+https://secure-example.com/urgent-account-verification
+
+Failure to act immediately may result in permanent account restriction.
+You may be asked to confirm your username, password, and other account detail=
+s.
+
+If you did not request this action, contact our security team using the
+reply address in this message.
+
+Regards,
+Bank Account Security Department
+
+---
+This message is fictional and was created only to test email-analysis softwar=
+e.
+It is not from a real bank. The domains use reserved example names and the
+IP address is from a documentation-only range. Do not send this email to
+anyone or treat its indicators as real-world threat intelligence.

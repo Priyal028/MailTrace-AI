@@ -1,0 +1,10 @@
+MailTrace AI prototype v2.3
+Authentication engine correctness update
+- DKIM DNS callback returns one byte string per TXT resource record (dkimpy contract); TXT character strings are concatenated only within each RR
+- Original uploaded .eml bytes remain the input to cryptographic DKIM verification
+- DMARC policy discovery checks the From domain and falls back to the organizational domain for subdomains, including the sp= policy tag
+- DMARC policy publication is kept separate from the authentication result and alignment result
+- DMARC reports pass only with independently verified aligned DKIM or trusted-ingress aligned SPF; fail only when both mechanisms are conclusively non-passing
+- SPF policy publication is kept separate from SPF evaluation; SPF evaluation requires trusted connecting IP, MAIL FROM and HELO values
+- Dashboard and PDF report distinguish policy publication, mechanism evaluation and DMARC authentication/alignment
+- Added regression tests for TXT RR boundaries, DMARC organizational-domain fallback, and authentication evidence handling

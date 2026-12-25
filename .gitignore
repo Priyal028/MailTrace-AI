@@ -1,0 +1,11 @@
+.env
+.venv/
+venv/
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+backend/mailtrace.db
+backend/uploads/
+.env.*
+!.env.example
